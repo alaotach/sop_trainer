@@ -1,0 +1,5 @@
+*.pptx
+.env
+.image_cache/
+__pycache__/
+*.pdf
